@@ -4,6 +4,7 @@ const url = (f: string) => `${import.meta.env.BASE_URL}img/${f}.webp`;
 /** Обложки островов по названию (названия уникальны во всех уровнях). Добавлять по мере готовности. */
 const COVERS: Record<string, string> = {
   'Песчаный берег': 'a1-1',
+  'Пальмовая роща': 'a1-2',
 };
 export const coverOf = (islandName: string) => (COVERS[islandName] ? url(COVERS[islandName]) : null);
 
